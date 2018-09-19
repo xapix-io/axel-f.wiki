@@ -25,7 +25,7 @@ If we want to organize those prices by basic numerical value, we can use `SORT` 
 
 `SORT(data.fleet_prices, _)`
   
-This would return `[9200, 16000, 17450,]`. 
+This would return `[9200, 16000, 17450]`. 
 
 ##### Other examples: 
 
