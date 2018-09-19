@@ -33,7 +33,6 @@
   * [[SPLIT]]
   * [[SUBSTITUTE]]
   * [[T]]
-  * [[TEXT]]
   * [[TRIM]]
   * [[UPPER]]
   * [[VALUE]]
