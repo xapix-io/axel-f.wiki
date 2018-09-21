@@ -65,4 +65,4 @@ For instance, if we wanted to limit the vehicles returned by axel-f, we could us
 
 ## Notes
 
-Functions can be opinionated about arguments in axel-f. The `LEN` function, for instance, can only be called on strings. `COUNT` can only be called on numbers; this is something to be aware of when using `FILTER` or other functions that can accept conditions or functions as arguments. 
+Functions can be opinionated about their arguments - the `LEN` function, for instance, can only be called on strings. `COUNT` can only be called on numbers; this is something to be aware of when using `FILTER` or other functions that can accept conditions or functions as arguments. 
