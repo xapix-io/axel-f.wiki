@@ -1,6 +1,6 @@
 # The AND Function 
 
-The `AND` function returns true if the provided arguments all return logical true, otherwise it returns false. In axel-f everything except FALSE is treated as true.
+The `AND` function returns true if the provided arguments all return logical true, otherwise it returns false. Everything except FALSE is treated as true.
 
 ## Syntax
 
