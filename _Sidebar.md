@@ -67,5 +67,6 @@
   * [[COUNT]]
   * [[MAX]]
   * [[MIN]]
+  * [[SUM]]
 
 </details>
