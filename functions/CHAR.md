@@ -21,4 +21,4 @@ Can be used to generate any code by Unicode table reference.
 
 ## Notes
 
-Almost the opposite of [`CODE`](https://github.com/xapix-io/xapix/wiki/Axel-F:-CODE), which takes an argument of a string  and returns a numerical Unicode value.
+Almost the opposite of [`CODE`](./CODE), which takes an argument of a string  and returns a numerical Unicode value.
