@@ -17,4 +17,4 @@ returns `100`
 
 ## Notes
 
-Almost the opposite of [`CHAR`](https://github.com/xapix-io/xapix/wiki/Axel-F:-CHAR), which takes an argument of a numerical Unicode value and returns a string.
+Almost the opposite of [`CHAR`](./CHAR), which takes an argument of a numerical Unicode value and returns a string.
