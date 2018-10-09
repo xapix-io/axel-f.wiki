@@ -9,7 +9,7 @@
 
 ## Uses
 
-Not commonly used as an explicit function in axel-f (as it doesn't do coercion), it will simply return the text value of a string or object reference: 
+`T` is not commonly used as an explicit function (as it doesn't do coercion), and it will simply return the text value of a string or object reference: 
 
 ```json
 {  
