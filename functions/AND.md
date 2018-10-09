@@ -25,7 +25,8 @@ Let's say we're given a response with some fleet deployment information that loo
 }
 ``` 
 
-And another set of deployment information from an api that returns 1 as true, and where there was no data returned for the `fleet_2` element: 
+And another set of deployment information from an api that returns 1 as true, and where there was no data returned for the `fleet_2` element:
+
 ```json
 {  
    "company_b":{  
