@@ -29,4 +29,4 @@ which returns `"THE TRIP WAS GOOD AS MEASURED BY STANDARD METRICS"`.
 
 ## Notes 
 
-For a function that sets all characters in a string to lowercase, use [`LOWER`](https://github.com/xapix-io/xapix/wiki/Axel-F:-LOWER)
+For a function that sets all characters in a string to lowercase, use [`LOWER`](./LOWER)
