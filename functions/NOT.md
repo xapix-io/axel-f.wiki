@@ -22,6 +22,7 @@ Let's say we're given a response with some fleet deployment information that loo
 ```
 
 Or, if the API doesn't respond with a boolean value: 
+  
 ```json
 {  
    "data_2":{  
