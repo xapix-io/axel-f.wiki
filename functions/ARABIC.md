@@ -33,4 +33,4 @@ This will return `14`.
 
 ## Notes
 
-To perform the opposite operation, transforming a given numerical value into Roman numerals, use [`ROMAN`](https://github.com/xapix-io/xapix/wiki/Axel-F:-ROMAN)
+To perform the opposite operation, transforming a given numerical value into Roman numerals, use [`ROMAN`](./Axel-F:-ROMAN)
