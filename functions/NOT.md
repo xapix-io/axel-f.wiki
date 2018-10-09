@@ -15,7 +15,7 @@ Let's say we're given a response with some fleet deployment information that loo
 {  
    "data":{  
       "fleet_ready":{  
-         "fleet_1": FALSE
+         "fleet_1": false
       }
    }
 }
