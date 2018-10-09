@@ -39,4 +39,4 @@ If we want to use the optional fourth argument, which specifies the occurrence t
 
 ## Notes 
 
-See [`REPLACE`](https://github.com/xapix-io/xapix/wiki/Axel-F:-REPLACE) for a similar string operation that can be done based on character indexes.  
+See [`REPLACE`](./REPLACE) for a similar string operation that can be done based on character indexes.  
