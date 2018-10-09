@@ -42,4 +42,4 @@ Which returns `770`.
   
 ## Notes
 
-For numerical functions (like SUM, AVERAGE, and ROUND), axel-f will always try to coerce incoming values into numbers. If a key in the data source has been deleted (meaning no value is now returned), this will yield an error as axel-f will be trying to coerce a nil value into a number.
+For numerical functions (like SUM, AVERAGE, and ROUND), incoming values will be coerced into numbers where possible. If a key in the data source has been deleted (meaning no value is now returned), this will yield an error as a nil value cannot be coerced into a number.
