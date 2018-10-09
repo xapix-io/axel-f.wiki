@@ -33,4 +33,4 @@ This would return `"XXV"`.
 
 ## Notes
 
-To perform the opposite operation, transforming a given Roman numeral into its numerical value, use [`ARABIC`](https://github.com/xapix-io/xapix/wiki/Axel-F:-ARABIC)
+To perform the opposite operation, transforming a given Roman numeral into its numerical value, use [`ARABIC`](./ARABIC)
