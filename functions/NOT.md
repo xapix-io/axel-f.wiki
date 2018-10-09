@@ -11,7 +11,7 @@ The `NOT` function returns the logical opposite of the argument it is passed.
 
 Let's say we're given a response with some fleet deployment information that looks like this:
 
-```
+```json
 {  
    "data":{  
       "fleet_ready":{  
@@ -22,7 +22,7 @@ Let's say we're given a response with some fleet deployment information that loo
 ```
 
 Or, if the API doesn't respond with a boolean value: 
-```
+```json
 {  
    "data_2":{  
       "fleet_ready":{  
@@ -39,7 +39,7 @@ This will return `true`.
 
 ##### Other Examples
 
-Since Axel interprets strings as "true", we might want to transform "not ready" into "false". To do so, we can use `NOT: 
+Since strings are interpreted as "true", we might want to transform "not ready" into "false". To do so, we can use `NOT: 
 
 `NOT(data_2.fleet_ready.fleet_1)`
   
