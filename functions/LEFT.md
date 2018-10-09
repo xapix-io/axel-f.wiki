@@ -31,6 +31,6 @@ which returns `1anb4`.
 
 ## Notes
 
-To get characters from the right side of a string, use [`RIGHT`](https://github.com/xapix-io/xapix/wiki/Axel-F:-RIGHT)
+To get characters from the right side of a string, use [`RIGHT`](./RIGHT)
 
 Unlike `RIGHT`, the segment position argument for `LEFT` is counted from left to right, as opposed to right to left. 
