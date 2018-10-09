@@ -25,13 +25,13 @@ Let's say we're given a response with some fleet deployment information that loo
 }
 ``` 
 
-And another set of deployment information from an api that returns 1 as true
-```
+And another set of deployment information from an api that returns 1 as true, and where there was no data returned for the `fleet_2` element: 
+```json
 {  
    "company_b":{  
       "deployments":{  
          "fleet_1":1,
-         "fleet_2":null // expected key not returned by api
+         "fleet_2":null 
       }
    }
 }
