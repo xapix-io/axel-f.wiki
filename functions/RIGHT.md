@@ -31,6 +31,6 @@ which returns `ca051`.
 
 ## Notes 
 
-To get characters from the left side of a string, use [`LEFT`](https://github.com/xapix-io/xapix/wiki/Axel-F:-LEFT)
+To get characters from the left side of a string, use [`LEFT`](./LEFT)
 
 Unlike `LEFT`, the segment position argument for `RIGHT` is counted from right to left, as opposed to left to right. 
