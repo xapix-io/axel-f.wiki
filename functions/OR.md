@@ -11,15 +11,15 @@ The `OR` function returns true if any provided arguments return logical true, ot
 
 ## Uses
 
-Let's say we're given a response with some fleet deployment information that looks like this:
+Let's say we're given a response with some fleet deployment information that looks like this, with the api returning no data for the `fleet_3` element:
 
-```
+```json
 {  
    "data":{  
       "fleet_ready":{  
          "fleet_1":true,
-         "fleet_2":FALSE,
-         "fleet_3":null // received no response from api 
+         "fleet_2":false,
+         "fleet_3":null 
       }
    }
 }
