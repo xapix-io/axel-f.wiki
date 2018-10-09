@@ -55,9 +55,9 @@ This would return `[2000, 2002]`.
 
 ##### Other examples: 
 
-FILTER is a very flexible function, and axel-f's dynamic references can be put to great use when building conditions. 
+FILTER is a very flexible function, and is especially so because it can interpret dynamic references. These can be put to great use when building conditions. 
 
-For instance, if we wanted to limit the vehicles returned by axel-f, we could use them in the context of a filter, like this:  
+For instance, if we wanted to limit the vehicles returned, we could invoke a dynamic reference (the `_` character) in the context of a filter, like this:  
   
 `FILTER(data.vehicles, _.year >= 2000) => [{"make":"BMW", "year":2002, "miles":80000}, {"make":"Mercedes Benz", "year":2000, "miles":20000}]`
   
