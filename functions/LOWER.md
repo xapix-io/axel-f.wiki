@@ -29,4 +29,4 @@ which returns `"trip was good as measured by standard metrics"`.
 
 ## Notes 
 
-For a function that sets all characters in a string to uppercase, use [`UPPER`](https://github.com/xapix-io/xapix/wiki/Axel-F:-UPPER)
+For a function that sets all characters in a string to uppercase, use [`UPPER`](./UPPER)
