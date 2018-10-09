@@ -14,12 +14,12 @@
 
 Let's say we're given a response with a list of car manufacturers for a given part, but each list is in a single string:
 
-```
+```json
 {  
    "data":{  
       "parts":{  
          "part_1": "Toyota, Hyundai, Kia, Mercedes Benz",
-         "part_2": "MAKE:BMW, MAKE:Mercedes MAKE:Benz, MAKE:Ford, MAKE:Tesla"
+         "part_2": "MAKE:BMW, MAKE:Mercedes MAKE:Benz, MAKE:Ford, MAKE:Tesla",
          "part_3": "Audi,,Volkswagen,,Jeep,,Dodge" 
       }
    }
