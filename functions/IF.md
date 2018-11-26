@@ -1,6 +1,6 @@
 # The IF Function 
 
-The `IF` function returns one value if true, and another if false; both are provided by arguments.
+`IF` returns one value if true, and another if false; both are provided by arguments.
 
 ## Syntax
 
