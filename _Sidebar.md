@@ -11,6 +11,8 @@
   <summary>Text Group</summary>
 
   * [[ARABIC]]
+  * [[BASE64DECODE]]
+  * [[BASE64ENCODE]]
   * [[CHAR]]
   * [[CODE]]
   * [[CONCATENATE]]
