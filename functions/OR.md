@@ -1,6 +1,6 @@
 # The OR Function 
 
-The `OR` function returns true if any provided arguments return logical true, otherwise it returns false. Everything except FALSE is treated as true.  
+`OR` returns true if any provided arguments return logical true, otherwise it returns false. Everything except FALSE is treated as true.  
 
 ## Syntax
 
