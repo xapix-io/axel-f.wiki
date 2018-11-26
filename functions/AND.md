@@ -1,6 +1,6 @@
 # The AND Function 
 
-The `AND` function returns true if the provided arguments all return logical true, otherwise it returns false. Everything except FALSE is treated as true.
+`AND` returns true if the provided arguments all return logical true, otherwise it returns false. Everything except FALSE is treated as true.
 
 ## Syntax
 
