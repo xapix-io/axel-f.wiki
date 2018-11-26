@@ -1,6 +1,6 @@
 # The NOT Function 
 
-The `NOT` function returns the logical opposite of the argument it is passed.
+`NOT` returns the logical opposite of the argument it is passed.
 
 ## Syntax
 
