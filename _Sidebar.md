@@ -19,6 +19,8 @@
   * [[DOLLAR]]
   * [[FIND]]
   * [[JOIN]]
+  * [[JSONDECODE]]
+  * [[JSONENCODE]]
   * [[LEFT]]
   * [[LEN]]
   * [[LOWER]]
