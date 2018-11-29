@@ -2,8 +2,6 @@
 ###### Function Group: Logical
 `AND` returns true if the provided arguments all return logical true, otherwise it returns false. Everything except FALSE is treated as true.
 
-Group: Logical
-
 ## Syntax
 
 `AND(arg1, [arg2...])`
