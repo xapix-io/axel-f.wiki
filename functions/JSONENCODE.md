@@ -1,5 +1,5 @@
 # The JSONENCODE Function
-
+###### Function Group: Text
 `JSONENCODE` encodes a context reference into JSON.
 
 ## Syntax

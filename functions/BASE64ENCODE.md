@@ -1,5 +1,5 @@
 # The BASE64ENCODE Function
-
+###### Function Group: Text
 `BASE64ENCODE` returns the base64 encoded version of a given string.
 
 ## Syntax

@@ -1,6 +1,6 @@
-# The EXACT Function 
-
-`EXACT` returns true or false depending on whether the two arguments provided are identical. 
+# The EXACT Function
+###### Function Group: Logical
+`EXACT` returns true or false depending on whether the two arguments provided are identical.
 
 ## Syntax
 
@@ -33,8 +33,8 @@ Let's say we receive some vendor information like that shown below:
 }
 ```  
 
-If we want to determine whether two vendor distributors were the same, we could examine the distributor keys for sameness: 
+If we want to determine whether two vendor distributors were the same, we could examine the distributor keys for sameness:
 
 `EXACT(data.vendor.vendor_1.distributor, data.vendor.vendor_2.distributor)`
-  
+
 This will return `true`.

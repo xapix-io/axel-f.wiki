@@ -1,11 +1,11 @@
-# The MAX Function 
-
-`MAX` returns the largest value in a numeric dataset. 
+# The MAX Function
+###### Function Group: Statistical
+`MAX` returns the largest value in a numeric dataset.
 
 ## Syntax
 
 `MAX(arg1, [arg2...])`
-* `arg1` can be a number, string or an array of numbers or strings (or anything that can be coerced into being a number) 
+* `arg1` can be a number, string or an array of numbers or strings (or anything that can be coerced into being a number)
 * `arg2` is optional, and has the same restrictions as `arg1`
 * `MAX` also takes an arbitrary number of additional arguments
 
@@ -25,13 +25,13 @@ Let's say we're given a response with some service station information that look
 }
 ```
 
-If we want to find highest rated service stations, we can just use `MAX`: 
-  
+If we want to find highest rated service stations, we can just use `MAX`:
+
 `MAX(data.local_service_ratings.cheapest, data.local_service_ratings.nearest)`
-  
+
 This will return `6`.
 
-##### Other Examples 
+##### Other Examples
 
 `MAX` can also take arrays as arguments.
 

@@ -1,6 +1,6 @@
-# The JOIN Function 
-
-`JOIN` joins arguments with a provided delimiter argument. 
+# The JOIN Function
+###### Function Group: Text
+`JOIN` joins arguments with a provided delimiter argument.
 
 ## Syntax
 
@@ -36,13 +36,13 @@ Let's say we're given a response with a list of car manufacturers for a given pa
 ```  
 
 
-If we want to compile an easier to read version of the distributors for a given part, we can use `JOIN`: 
+If we want to compile an easier to read version of the distributors for a given part, we can use `JOIN`:
 `JOIN(", " data.parts.part_1)`
-  
+
 This will return `"Toyota, Hyundai, Kia, Mercedes Benz"`.
 
-##### Other Examples 
+##### Other Examples
 
-We can also add the third, optional argument, to combine multiple values or arrays, like this: 
-  
+We can also add the third, optional argument, to combine multiple values or arrays, like this:
+
 `JOIN(", " data.parts.part_1, data.parts.part_2) => "Toyota, Hyundai, Kia, Mercedes Benz, BMW, Mercedes Benz, Ford, Tesla"`

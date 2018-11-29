@@ -1,5 +1,5 @@
-# The REPT Function 
-
+# The REPT Function
+###### Function Group: Text
 `REPT` repeats a string a given number of times
 
 ## Syntax
@@ -15,13 +15,13 @@ Let's say we get a response with a string with some product information, as belo
 ```json
 {  
    "data":{  
-      "product_code": "2zf13" 
+      "product_code": "2zf13"
    }
 }
 ```  
 
-If some finicky endpoint requires that we repeat it twice, we can use `REPT`: 
-  
+If some finicky endpoint requires that we repeat it twice, we can use `REPT`:
+
 `REPT(data.trip.product_code, 2)`
-  
+
 which returns `"2zf132zf13"`.

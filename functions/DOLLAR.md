@@ -1,6 +1,6 @@
-# The DOLLAR Function 
-
-`DOLLAR` returns the value in dollars of a given number. 
+# The DOLLAR Function
+###### Function Group: Text
+`DOLLAR` returns the value in dollars of a given number.
 
 ## Syntax
 
@@ -26,14 +26,14 @@ Let's say we receive some purchasing information like that shown below:
 }
 ```  
 
-If we want to transform that into something more readable, we can use `DOLLAR`: 
+If we want to transform that into something more readable, we can use `DOLLAR`:
 
 `DOLLAR(data.purchases.region.east)`
-  
+
 This would return `$2019900.00`.
 
 ##### Other examples
 
-`DOLLAR` can also take a second, rounding argument - for example: 
+`DOLLAR` can also take a second, rounding argument - for example:
 
-`DOLLAR(data.purchases.region.west, 1) => $1563005.0` 
+`DOLLAR(data.purchases.region.west, 1) => $1563005.0`

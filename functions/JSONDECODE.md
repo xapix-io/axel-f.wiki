@@ -1,5 +1,5 @@
 # The JSONDECODE Function
-
+###### Function Group: Text
 `JSONDECODE` returns the decoded contents of a JSON encoded string.
 
 ## Syntax

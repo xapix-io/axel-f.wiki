@@ -1,11 +1,11 @@
-# The UNIQUE Function 
-
+# The UNIQUE Function
+###### Function Group: Filter
 `UNIQUE` returns an array of unique values taken from the source array.  
 
 ## Syntax
 
 `UNIQUE(arg1)`
-* `arg1` is an array of values 
+* `arg1` is an array of values
 
 ## Uses
 
@@ -40,11 +40,11 @@ Let's say we're given a response with some vehicle information that looks like t
 }
 ```  
 \
-If we are only interested in _which_ makes appear, and not their frequency or any other information, we could simply write the following: 
-  
+If we are only interested in _which_ makes appear, and not their frequency or any other information, we could simply write the following:
+
 `UNIQUE(data.makes)`
-  
-Which returns `["BMW", "Mercedes Benz", "Toyota"]`. 
+
+Which returns `["BMW", "Mercedes Benz", "Toyota"]`.
 
 ##### Other Examples
 
@@ -54,4 +54,4 @@ Which returns `["BMW", "Mercedes Benz", "Toyota"]`.
 
 ## Notes
 
-`UNIQUE` can determine uniqueness across all basic types, including `integers`, `strings`, `floats`, and `booleans`, but it can also determine uniqueness between complex data structures like hashes, sets, and arrays. 
+`UNIQUE` can determine uniqueness across all basic types, including `integers`, `strings`, `floats`, and `booleans`, but it can also determine uniqueness between complex data structures like hashes, sets, and arrays.

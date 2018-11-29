@@ -1,6 +1,6 @@
-# The CODE Function 
-
-`CODE` returns the numeric Unicode map value of the first character in the argument. 
+# The CODE Function
+###### Function Group: Text
+`CODE` returns the numeric Unicode map value of the first character in the argument.
 
 ## Syntax
 
@@ -9,7 +9,7 @@
 
 ## Uses
 
-Can be used to find the numerical Unicode value of a given string, i.e: 
+Can be used to find the numerical Unicode value of a given string, i.e:
 
 `CODE("d")`
 

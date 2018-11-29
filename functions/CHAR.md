@@ -1,5 +1,5 @@
 # The CHAR Function
-
+###### Function Group: Text
 `CHAR` can be used with an argument of a Unicode table reference to generate a character.  
 
 ## Syntax

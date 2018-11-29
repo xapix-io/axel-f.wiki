@@ -1,6 +1,6 @@
-# The MAP Function 
-
-`MAP` applies a function to every element in a collection and returns an array. 
+# The MAP Function
+###### Function Group: Filter
+`MAP` applies a function to every element in a collection and returns an array.
 
 ## Syntax
 
@@ -21,8 +21,8 @@ Let's say we're given a response with some vehicle information that looks like t
 }
 ```  
 
-If we want all of the values in `fleet_names` to be capitalized, we can use `MAP`: 
+If we want all of the values in `fleet_names` to be capitalized, we can use `MAP`:
 
 `MAP(UPPER(_), data.fleet_names)`
-  
+
 This would return `["BMW, "AUDI", "MERCEDES BENZ"]`.

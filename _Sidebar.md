@@ -71,6 +71,7 @@
   * [[COUNT]]
   * [[MAX]]
   * [[MIN]]
+  * [[ROUND]]
   * [[SUM]]
 
 </details>

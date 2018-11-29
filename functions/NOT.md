@@ -1,5 +1,5 @@
-# The NOT Function 
-
+# The NOT Function
+###### Function Group: Logical
 `NOT` returns the logical opposite of the argument it is passed.
 
 ## Syntax
@@ -21,8 +21,8 @@ Let's say we're given a response with some fleet deployment information that loo
 }
 ```
 
-Or, if the API doesn't respond with a boolean value: 
-  
+Or, if the API doesn't respond with a boolean value:
+
 ```json
 {  
    "data_2":{  
@@ -35,17 +35,17 @@ Or, if the API doesn't respond with a boolean value:
 We can use `NOT` to transform the return value in the first example into it's opposite:
 
 `NOT(data.fleet_ready.fleet_1)`
-  
+
 This will return `true`.
 
 ##### Other Examples
 
-Since strings are interpreted as "true", we might want to transform "not ready" into "false". To do so, we can use `NOT: 
+Since strings are interpreted as "true", we might want to transform "not ready" into "false". To do so, we can use `NOT:
 
 `NOT(data_2.fleet_ready.fleet_1)`
-  
+
 This would return `false`.
 
-## NOTES 
+## NOTES
 
-`NOT` can also be used elegantly in combination with `FILTER` or `MAP` to sort results based on a given expression. 
+`NOT` can also be used elegantly in combination with `FILTER` or `MAP` to sort results based on a given expression.

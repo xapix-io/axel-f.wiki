@@ -1,6 +1,6 @@
-# The ARABIC Function 
-
-`ARABIC` returns the numerical value of a Roman numeral. 
+# The ARABIC Function
+###### Function Group: Text
+`ARABIC` returns the numerical value of a Roman numeral.
 
 ## Syntax
 
@@ -25,10 +25,10 @@ Let's say we receive some product information like that shown below:
 }
 ```  
 
-If we want to transform that stereo version into something more readable, we can use `ARABIC`: 
+If we want to transform that stereo version into something more readable, we can use `ARABIC`:
 
 `ARABIC(data.vehicle.stereo.version)`
-  
+
 This will return `14`.
 
 ## Notes

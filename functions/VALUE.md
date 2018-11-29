@@ -1,6 +1,6 @@
-# The VALUE Function 
-
-`VALUE` converts numbers in string format into numbers. 
+# The VALUE Function
+###### Function Group: Text
+`VALUE` converts numbers in string format into numbers.
 
 ## Syntax
 
@@ -9,7 +9,7 @@
 
 ## Uses
 
-If we receive a response containing driving data, like that shown below: 
+If we receive a response containing driving data, like that shown below:
 
 ```json
 {  
@@ -27,7 +27,7 @@ If we receive a response containing driving data, like that shown below:
    }
 }
 ```
-If we'd like to convert some of the mileage data to a numerical value, we can use `VALUE`: 
+If we'd like to convert some of the mileage data to a numerical value, we can use `VALUE`:
 
 `VALUE(data.driver_stats.driver_1.avg_mpg)`
 

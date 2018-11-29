@@ -1,5 +1,5 @@
 # The BASE64DECODE Function
-
+###### Function Group: Text
 `BASE64DECODE` returns the decoded contents of a given base64 encoded string.
 
 ## Syntax

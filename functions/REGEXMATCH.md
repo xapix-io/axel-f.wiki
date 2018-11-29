@@ -1,12 +1,12 @@
-# The REGEXMATCH Function 
-
+# The REGEXMATCH Function
+###### Function Group: Text
 `REGEXMATCH` returns a boolean value determined by whether a provided regex can be matched within a string.
 
 ## Syntax
 
 `REGEXMATCH(arg1, arg2)`
 * `arg1` is a string to be searched
-* `arg2` is the regex pattern to be searched for 
+* `arg2` is the regex pattern to be searched for
 
 ## Uses
 
@@ -24,7 +24,7 @@ Let's say we're given a response with some vehicle information that looks like t
 }
 ```  
 
-If we want to know whether a specific part has been mentioned,for instance, "radiator" or "radiators": 
+If we want to know whether a specific part has been mentioned,for instance, "radiator" or "radiators":
 
 `REGEXMATCH(data.mechanic_reports.vehicle_1.description,  "radiator.")`
 

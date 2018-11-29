@@ -1,11 +1,11 @@
-# The UPPER Function 
-
-`UPPER` converts a given string to uppercase. 
+# The UPPER Function
+###### Function Group: Text
+`UPPER` converts a given string to uppercase.
 
 ## Syntax
 
 `UPPER(arg1)`
-* `arg1` is the string to be lowercased 
+* `arg1` is the string to be lowercased
 
 ## Uses
 
@@ -21,12 +21,12 @@ Let's say we receive an api response , as below:
 }
 ```  
 
-To make it uppercase, we can use `UPPER`: 
-  
+To make it uppercase, we can use `UPPER`:
+
 `UPPER(data.trip.summary)`
-  
+
 which returns `"THE TRIP WAS GOOD AS MEASURED BY STANDARD METRICS"`.
 
-## Notes 
+## Notes
 
 For a function that sets all characters in a string to lowercase, use [`LOWER`](./LOWER)

@@ -1,6 +1,6 @@
-# The CONCATENATE Function 
-
-`CONCATENATE` appends strings to one another. 
+# The CONCATENATE Function
+###### Function Group: Text
+`CONCATENATE` appends strings to one another.
 
 ## Syntax
 
@@ -26,14 +26,14 @@ Let's say we're given a response with some vehicle information that looks like t
 }
 ```  
 
-If we want to combine the information on `vehicle_1` into a meta-vehicle tag, we could do so by using the `CONCATENATE` function. 
+If we want to combine the information on `vehicle_1` into a meta-vehicle tag, we could do so by using the `CONCATENATE` function.
 
 `CONCATENATE(data.vehicle_1.make, "-", data.vehicle_1.vin)`
-  
+
 This would return `"Toyota-A31z056`.
 
-##### Other Examples 
+##### Other Examples
 
-Concatenate can also take an array of strings, which it will merge into a single string. For example, 
+Concatenate can also take an array of strings, which it will merge into a single string. For example,
 
 `CONCATENATE({"a","a","a","a"}) => "aaaa"`

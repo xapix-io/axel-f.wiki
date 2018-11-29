@@ -1,6 +1,6 @@
-# The ROMAN Function 
-
-`ROMAN` returns the Roman numeral representation of a numerical value. 
+# The ROMAN Function
+###### Function Group: Text
+`ROMAN` returns the Roman numeral representation of a numerical value.
 
 ## Syntax
 
@@ -25,10 +25,10 @@ Let's say we receive some product information like that shown below:
 }
 ```  
 
-If we wanted to transform that stereo version into something more visually intriguing, we can use `ROMAN`: 
+If we wanted to transform that stereo version into something more visually intriguing, we can use `ROMAN`:
 
 `ROMAN(data.vehicle.stereo.version)`
-  
+
 This would return `"XXV"`.
 
 ## Notes
