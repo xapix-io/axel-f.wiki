@@ -11,16 +11,12 @@
   <summary>Text Group</summary>
 
   * [[ARABIC]]
-  * [[BASE64DECODE]]
-  * [[BASE64ENCODE]]
   * [[CHAR]]
   * [[CODE]]
   * [[CONCATENATE]]
   * [[DOLLAR]]
   * [[FIND]]
   * [[JOIN]]
-  * [[JSONDECODE]]
-  * [[JSONENCODE]]
   * [[LEFT]]
   * [[LEN]]
   * [[LOWER]]
@@ -49,6 +45,7 @@
 
   * [[AND]]
   * [[IF]]
+  * [[IFS]]
   * [[NOT]]
   * [[OR]]
 
@@ -73,5 +70,28 @@
   * [[MIN]]
   * [[ROUND]]
   * [[SUM]]
+
+</details>
+
+<details>
+  <summary>Base64</summary>
+
+  * [[BASE64.ENCODE]]
+  * [[BASE64.DECODE]]
+
+</details>
+
+<details>
+  <summary>Json</summary>
+
+  * [[JSON.ENCODE]]
+  * [[JSON.DECODE]]
+
+</details>
+
+<details>
+  <summary>Geo</summary>
+
+  * [[GEO.DISTANCE]]
 
 </details>

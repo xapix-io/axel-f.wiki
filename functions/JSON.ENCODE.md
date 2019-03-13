@@ -1,10 +1,10 @@
-# The JSONENCODE Function
-###### Function Group: Text
-`JSONENCODE` encodes a context reference into JSON.
+# The JSON.ENCODE Function
+###### Function Group: Json
+`JSON.ENCODE` encodes a context reference into JSON.
 
 ## Syntax
 
-`JSONENCODE(arg1)`
+`JSON.ENCODE(arg1)`
 * `arg1` is a string
 
 ## Uses
@@ -12,16 +12,16 @@
 Let's say we receive some vehicle information like that shown below:
 
 ```json
-{  
-   "data":{  
+{
+   "data":{
       "vehicle":{ "model": "prototype", "serial_numbers": [1, 2, 3] }
    }
 }
-```  
+```
 
-If we want to pass along that vehicle information as a JSON string, we can use `JSONENCODE`:
+If we want to pass along that vehicle information as a JSON string, we can use `JSON.ENCODE`:
 
-`JSONENCODE(data.vehicle)`
+`JSON.ENCODE(data.vehicle)`
 
 This will return `'{"model": "prototype", "serial numbers": [1,2,3]}'`.
 
@@ -29,4 +29,4 @@ This will return `'{"model": "prototype", "serial numbers": [1,2,3]}'`.
 
 This function can only take a context reference (i.e. `data.vehicle`), which means that passing map literals directly into the function won't work.
 
-To perform the opposite operation, decoding a given JSON, use [`JSONDECODE`](./JSONDECODE)
+To perform the opposite operation, decoding a given JSON, use [`JSON.DECODE`](./JSON.DECODE)
