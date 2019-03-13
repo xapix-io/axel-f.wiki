@@ -90,6 +90,13 @@
 </details>
 
 <details>
+  <summary>Hash</summary>
+
+  * [[HASH.SHA256]]
+
+</details>
+
+<details>
   <summary>Geo</summary>
 
   * [[GEO.DISTANCE]]
