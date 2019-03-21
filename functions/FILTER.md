@@ -49,7 +49,7 @@ Let's say we're given a response with some vehicle information that looks like t
 
 Let's say we want to restrict our shown years to those from 2000 and above. To do that with the above data, we could use a function like this:  
 
-`FILTER(data.years, _ >= 2000)`
+`FILTER(_ >= 2000, data.years)`
 
 This would return `[2000, 2002]`.
 
@@ -59,9 +59,9 @@ FILTER is a very flexible function, and is especially so because it can interpre
 
 For instance, if we wanted to limit the vehicles returned, we could invoke a dynamic reference (the `_` character) in the context of a filter, like this:  
 
-`FILTER(data.vehicles, _.year >= 2000) => [{"make":"BMW", "year":2002, "miles":80000}, {"make":"Mercedes Benz", "year":2000, "miles":20000}]`
+`FILTER(_.year >= 2000, data.vehicles) => [{"make":"BMW", "year":2002, "miles":80000}, {"make":"Mercedes Benz", "year":2000, "miles":20000}]`
 
-`FILTER(data.models, LEN(_) > 3) => ["Toyota", "Mercedes Benz"]`
+`FILTER(LEN(_) > 3, data.models) => ["Toyota", "Mercedes Benz"]`
 
 ## Notes
 
