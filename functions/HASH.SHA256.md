@@ -1,6 +1,6 @@
 # The HASH.SHA256 Function
 ###### Function Group: Hash
-`HASH.SHA256` returns the hash calculated from the given string using sha256 algorythm.
+`HASH.SHA256` returns the hash calculated from the given string using sha256 algorithm.
 
 ## Syntax
 
@@ -20,7 +20,7 @@ With given context:
 }
 ```
 
-If we need to calculate digest for such context, we can use `JSON.ENCODE` to transform the context into string and pass that string to `HASH.SHA256` to calculate digest:
+If we need to calculate the digest for the above context, we can use `JSON.ENCODE` to transform the context into a string and pass that string to `HASH.SHA256` to calculate the digest:
 
 `HASH.SHA256(JSON.ENCODE(_))`
 
