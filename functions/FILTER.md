@@ -5,9 +5,9 @@
 ## Syntax
 
 `FILTER(arg1, arg2(_))`
-* `arg1` is an array of values
-* `arg2` is the condition which will be applied to members of arg1
-* `_` is the dynamic reference to the elements of arg1
+* `arg1` is the condition which will be evaluated on members of arg2
+* `arg2` is an array of values
+* `_` is the dynamic reference to the elements of arg2
 
 ## Uses
 
