@@ -102,3 +102,11 @@
   * [[GEO.DISTANCE]]
 
 </details>
+
+<details>
+  <summary>Object</summary>
+
+  * [[OBJECT.NEW]]
+  * [[OBJECT.MERGE]]
+
+</details>
