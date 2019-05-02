@@ -4,10 +4,9 @@
 
 ## Syntax
 
-`OBJECT.MERGE([arg1...], arg2(_))`
+`OBJECT.MERGE([arg1...])`
 * `arg1` is an arbitrary number of objects or key/value pairs.
-* _ is the dynamic reference to the elements of arg2
-* `OBJECT.MERGE` can take an arbitrary number of arguments
+* `arg1` can also contain a dynamic reference to the current data context, which is accessed with the `_` character.
 
 ## Uses
 
@@ -21,8 +20,12 @@ Let's say we're given a response with some vehicle performance information that 
       "fuel_efficiency": 95,
       "breaking_time": 2400
     },
-    "fleets": ["alpha", "bravo", "charlie"]
-  }
+    "fleets": ["alpha", "bravo", "charlie"],
+  }, 
+  "active_fleet": {
+     "active": true, 
+     "name": ""
+  } 
 }
 ```
 
@@ -32,4 +35,20 @@ If we want to merge the vehicles VIN into the `vehicle` hash, we can used the `O
 
 In the above case, the first argument is a hash referenced in the context. 
 
-This would return `{{"VIN": "3VWJP7AT9CM624721",  "fuel_efficiency": 95, "breaking_time": 2400 }}`.
+This would return `{"VIN": "3VWJP7AT9CM624721",  "fuel_efficiency": 95, "breaking_time": 2400 }`.
+
+It is also possible to employ the dynamic reference character in using `OBJECT.MERGE`. For instance, if we wanted to generate a set of objects describing fleet activity status, we could do it as seen below: 
+
+`MAP(OBJECT.MERGE({{data.active_fleet, _}}, MAP(OBJECT.NEW({{"name", _}}), data.fleets))`
+
+This would return: 
+`[  "active_fleet": {
+     "active": true, 
+     "name": "alpha"
+  }   "active_fleet": {
+     "active": true, 
+     "name": "bravo"
+  }   "active_fleet": {
+     "active": true, 
+     "name": "charlie"
+  } ]`.
