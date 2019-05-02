@@ -1,6 +1,6 @@
 # The OBJECT.NEW Function
 ###### Function Group: Object
-Generates a new Object from a collection of key/value pairs. If the same key is present in multiple objects, the mapping will default to right-to-left precedence.
+`OBJECT.NEW` generates a new Object from a collection of key/value pairs. If the same key is present in multiple objects, the mapping will default to right-to-left precedence.
 
 ## Syntax
 
