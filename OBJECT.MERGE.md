@@ -1,6 +1,6 @@
 # The OBJECT.MERGE Function
 ###### Function Group: Object
-`OBJECT.MERGE` merges two or more objects. If the same key is present in multiple objects, the mapping will default to right-to-left precedence. 
+`OBJECT.MERGE` merges two or more objects. If the same key is present multiple times, the rightmost value will be used.
 
 ## Syntax
 
