@@ -42,7 +42,7 @@ It is also possible to employ the dynamic reference character in using `OBJECT.M
 `MAP(OBJECT.MERGE({{data.active_fleet, _}}, MAP(OBJECT.NEW({{"name", _}}), data.fleets))`
 
 This would return: 
-`[  "active_fleet": {
+```[  "active_fleet": {
      "active": true, 
      "name": "alpha"
   }   "active_fleet": {
@@ -51,4 +51,4 @@ This would return:
   }   "active_fleet": {
      "active": true, 
      "name": "charlie"
-  } ]`.
+  } ]```.
