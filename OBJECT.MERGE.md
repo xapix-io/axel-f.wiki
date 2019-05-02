@@ -52,13 +52,13 @@ This would return:
  {
    "active_fleet": {
      "active": true,
-     "name": "alpha"
+     "name": "bravo"
    }
  },
  {
    "active_fleet": {
      "active": true,
-     "name": "alpha"
+     "name": "charlie"
    }
  }]
 ``` .
