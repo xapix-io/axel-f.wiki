@@ -1,12 +1,11 @@
 # The OBJECT.NEW Function
 ###### Function Group: Object
-`OBJECT.NEW` Generates a new Object from a collection of key/value pairs.
+Generates a new Object from a collection of key/value pairs. If the same key is present in multiple objects, the mapping will default to right-to-left precedence.
 
 ## Syntax
 
-`OBJECT.NEW([arg1...])`
+`OBJECT.NEW(arg1)`
 * `arg1` is a collection of key/value pairs.
-* `OBJECT.NEW` can accept an arbitrary number of arguments.
 
 ## Uses
 
