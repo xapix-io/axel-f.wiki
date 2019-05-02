@@ -31,7 +31,7 @@ If we want to create a new object, we can used the `OBJECT.NEW` function like th
 
 This would return `{ "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }`.
 
-It is also possible to employ the dynamic reference character in using `OBJECT.NEW`. For instance, if we wanted too parse the fleet names into an array of objects, we could do so like this: 
+It is also possible to employ the dynamic reference character in using `OBJECT.NEW`. For instance, if we wanted to parse the fleet names into an array of objects, we could do so like this: 
 
 `MAP(OBJECT.NEW({{"fleet_name", _}}), data.fleets)`
 
