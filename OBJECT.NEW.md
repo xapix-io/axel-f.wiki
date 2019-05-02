@@ -4,8 +4,9 @@
 
 ## Syntax
 
-`OBJECT.NEW(collection)`
-* `collection` is a group of key/value pairs.
+`OBJECT.NEW([arg1...])`
+* `arg1` is a collection of key/value pairs.
+* `OBJECT.NEW` can accept an arbitrary number of arguments.
 
 ## Uses
 
