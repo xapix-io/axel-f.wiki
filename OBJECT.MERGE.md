@@ -42,15 +42,23 @@ It is also possible to employ the dynamic reference character in using `OBJECT.M
 `MAP(OBJECT.MERGE({{data.active_fleet, _}}, MAP(OBJECT.NEW({{"name", _}}), data.fleets))`
 
 This would return: 
-```
-[  "active_fleet": {
-     "active": true, 
+```json
+[{
+  "active_fleet": {
+    "active": true,
+    "name": "alpha"
+  }
+},
+ {
+   "active_fleet": {
+     "active": true,
      "name": "alpha"
-  }   "active_fleet": {
-     "active": true, 
-     "name": "bravo"
-  }   "active_fleet": {
-     "active": true, 
-     "name": "charlie"
-  } ]
-```.
+   }
+ },
+ {
+   "active_fleet": {
+     "active": true,
+     "name": "alpha"
+   }
+ }]
+``` .
