@@ -28,7 +28,7 @@ Let's say we're given a response with some vehicle performance information that 
 
 If we want to merge the vehicles VIN into the `vehicle` hash, we can used the `OBJECT.MERGE` function like this:
 
-`OBJECT.MERGE(data.vehicle_performance_metrics.vehicle, {{"VIN", data.vehicle_performance_metrics.vin}})`
+`OBJECT.MERGE(data.vehicle, {{"VIN", data.vin}})`
 
 In the above case, the first argument is a hash referenced in the context. 
 
