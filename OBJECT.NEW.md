@@ -6,6 +6,7 @@
 
 `OBJECT.NEW(arg1)`
 * `arg1` is a collection of key/value pairs.
+* `arg1` can also contain a dynamic reference to the current data context, which is accessed with the `_` character
 
 ## Uses
 
@@ -14,16 +15,15 @@ Let's say we're given a response with some vehicle performance information that 
 ```json
 {
   "data": {
-    "vehicle_performance_metrics": {
-      "vin": "3VWJP7AT9CM624721",
-      "vehicle": {
-        "fuel_efficiency": 95,
-        "breaking_time": 2400
-      },
-      "fleet": 113
-    }
+    "vin": "3VWJP7AT9CM624721",
+    "vehicle": {
+      "fuel_efficiency": 95,
+      "breaking_time": 2400
+    },
+    "fleet": 113
   }
 }
+
 
 ```
 
