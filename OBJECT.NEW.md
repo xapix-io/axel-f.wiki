@@ -31,10 +31,10 @@ If we want to create a new object, we can used the `OBJECT.NEW` function like th
 
 `OBJECT.NEW({{data.vin, data.vehicle}})`
 
-This would return `{ "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }.
+This would return `{ "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }`.
 
 It is also possible to employ the dynamic reference character in using `OBJECT.NEW`. For instance, if we wanted too parse the fleet names into an array of objects, we could do so like this: 
 
 `MAP(OBJECT.NEW({{"fleet_name", _}}), data.fleets)`
 
-This would return `[{"fleet_name": "alpha"}, {"fleet_name": "bravo"}, {"fleet_name": "charlie}]`
+This would return `[{"fleet_name": "alpha"}, {"fleet_name": "bravo"}, {"fleet_name": "charlie}]`.
