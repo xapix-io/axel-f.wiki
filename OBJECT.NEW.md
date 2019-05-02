@@ -13,21 +13,22 @@ Let's say we're given a response with some vehicle performance information that 
 
 ```json
 {
-	"data": {
-		"vehicle_performance_metrics": [{
-			"vin": "3VWJP7AT9CM624721",
-			"vehicle": {
-				"fuel_efficiency": 95,
-				"breaking_time": 2400
-			},
-			"fleet": 113
-		}]
-	}
+  "data": {
+    "vehicle_performance_metrics": [{
+      "vin": "3VWJP7AT9CM624721",
+      "vehicle": {
+        "fuel_efficiency": 95,
+        "breaking_time": 2400
+      },
+      "fleet": 113
+    }]
+  }
 }
+
 ```
 
 If we want to create a new object, we can used the `OBJECT.NEW` function like this:
 
 `OBJECT.NEW({data.vehicle_performance_metrics.vin, data.vehicle_performance_metrics.vehicle})`
 
-This would return { "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }.
+This would return `{ "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }`.
