@@ -4,9 +4,10 @@
 
 ## Syntax
 
-`OBJECT.MERGE([arg1...])`
-* `arg1` is an arbitrary number of objects or key/value pairs.
-* `arg1` can also contain a dynamic reference to the current data context, which is accessed with the `_` character.
+`OBJECT.MERGE(arg1, [arg2...])`
+* `arg1` is an object or key/value pair.
+* `OBJECT.MERGE` can accept an arbitrary number of objects or key/value pairs
+* Any argument can also contain a dynamic reference to the current data context, which is accessed with the `_` character.
 
 ## Uses
 
