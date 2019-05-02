@@ -6,3 +6,4 @@
 
 `OBJECT.NEW(collection)`
 * `collection` is a group of key/value pairs.
+
