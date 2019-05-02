@@ -4,7 +4,7 @@
 
 ## Syntax
 
-`OBJECT.NEW([arg1...])`
+`OBJECT.NEW(arg1)`
 * `arg1` is a collection of key/value pairs.
 * `arg1` can also contain a dynamic reference to the current data context, which is accessed with the `_` character.
 
