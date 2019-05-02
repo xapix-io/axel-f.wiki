@@ -23,8 +23,6 @@ Let's say we're given a response with some vehicle performance information that 
     "fleets": ["alpha", "bravo", "charlie"]
   }
 }
-
-
 ```
 
 If we want to create a new object, we can used the `OBJECT.NEW` function like this:
