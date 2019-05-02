@@ -21,10 +21,6 @@ Let's say we're given a response with some vehicle performance information that 
       "vehicle": {
         "fuel_efficiency": 95,
         "breaking_time": 2400
-      },
-      "auxiliary": {
-        "fuel_efficiency": 95,
-        "breaking_time": 2400
       }
     }]
   }
