@@ -48,8 +48,8 @@ It is also possible to employ the dynamic reference character in using `OBJECT.M
 This would return: 
 ```json
 [
-  { "active_fleet": { "active": true, "name": "alpha" } },
-  { "active_fleet": { "active": true, "name": "bravo" } },
-  { "active_fleet": { "active": true, "name": "charlie" } }
+  { "active": true, "name": "alpha" },
+  { "active": true, "name": "bravo" },
+  { "active": true, "name": "charlie" }
 ]
 ```
