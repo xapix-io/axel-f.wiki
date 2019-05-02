@@ -30,6 +30,6 @@ Let's say we're given a response with some vehicle performance information that 
 
 If we want to create a new object, we can used the `OBJECT.NEW` function like this:
 
-`OBJECT.NEW({data.vehicle_performance_metrics.vin, data.vehicle_performance_metrics.vehicle})`
+`OBJECT.NEW({{data.vehicle_performance_metrics.vin, data.vehicle_performance_metrics.vehicle}})`
 
 This would return `{ "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }`.
