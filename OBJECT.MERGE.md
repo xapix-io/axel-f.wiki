@@ -16,16 +16,14 @@ Let's say we're given a response with some vehicle performance information that 
 ```json
 {
   "data": {
-    "vehicle_performance_metrics": {
-      "vin": "3VWJP7AT9CM624721",
-      "vehicle": {
-        "fuel_efficiency": 95,
-        "breaking_time": 2400
-      }
-    }
+    "vin": "3VWJP7AT9CM624721",
+    "vehicle": {
+      "fuel_efficiency": 95,
+      "breaking_time": 2400
+    },
+    "fleets": ["alpha", "bravo", "charlie"]
   }
 }
-
 ```
 
 If we want to merge the vehicles VIN into the `vehicle` hash, we can used the `OBJECT.MERGE` function like this:
