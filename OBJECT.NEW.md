@@ -42,8 +42,8 @@ It is also possible to employ the dynamic reference character in using `OBJECT.N
 This would return: 
 ```json
 [ 
-  {"fleet_name": "alpha"}, 
-  {"fleet_name": "bravo"},
-  {"fleet_name": "charlie}
+  { "fleet_name": "alpha" }, 
+  { "fleet_name": "bravo" },
+  { "fleet_name": "charlie" }
 ]
 ```
