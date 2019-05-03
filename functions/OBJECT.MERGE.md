@@ -37,6 +37,7 @@ If we want to merge the vehicles VIN into the `vehicle` hash, we can used the `O
 In the above case, the first argument is a hash referenced in the context. 
 
 This would return:
+
 ```json
 { "VIN": "3VWJP7AT9CM624721", "fuel_efficiency": 95, "breaking_time": 2400 }
 ```
@@ -46,6 +47,7 @@ It is also possible to employ the dynamic reference character in using `OBJECT.M
 `MAP(OBJECT.MERGE({{data.active_fleet, _}}, MAP(OBJECT.NEW({{"name", _}}), data.fleets))`
 
 This would return: 
+
 ```json
 [
   { "active": true, "name": "alpha" },
