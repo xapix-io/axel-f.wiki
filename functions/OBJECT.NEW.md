@@ -40,6 +40,7 @@ It is also possible to employ the dynamic reference character in using `OBJECT.N
 `MAP(OBJECT.NEW({{"fleet_name", _}}), data.fleets)`
 
 This would return: 
+
 ```json
 [ 
   { "fleet_name": "alpha" }, 
