@@ -4,6 +4,7 @@
 * [[Rationale]]
 * [[Quick Start]]
 * [[Difference from Excel]]
+* [[Language Reference]]
 
 ## Available Functions ##
 
