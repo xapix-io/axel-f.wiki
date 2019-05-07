@@ -1,12 +1,13 @@
 # The WITH Function
 ###### Function Group: Macro
-WITH arguments occur in a closure, definition of variables generates a new Object from a collection of key/value pairs. If the same key is present multiple times, the rightmost value will be used.
+WITH arguments occur in a closure, and as such can be defined as variables within the scope of the function arguments. 
 
 ## Syntax
 
-`OBJECT.NEW(arg1)`
-* `arg1` is a collection of key/value pairs.
-* `arg1` can also contain a dynamic reference to the current data context, which is accessed with the `_` character.
+`WITH([arg1...], arg2)`
+* `arg1` is variable binding, wherein the first argument is the name and the second argument is the variable binding
+* `WITH` takes an indeterminate number of variable binding arguments 
+* `arg2` is the last expression - all previous argument pairs will constitute variable assignments. The result of this expression will be what is returned by the `WITH` function.  
 
 ## Uses
 
@@ -15,36 +16,27 @@ Let's say we're given a response with some vehicle performance information that 
 ```json
 {
   "data": {
-    "vin": "3VWJP7AT9CM624721",
-    "vehicle": {
-      "fuel_efficiency": 95,
-      "breaking_time": 2400
-    },
-    "fleets": ["alpha", "bravo", "charlie"]
+    "vehicle_ratings": [92, 84, 71, 80, 96]
   }
 }
 ```
 
-If we want to create a new object, we can used the `OBJECT.NEW` function like this:
+If we wanted relative vehicle scores, with the highest existing score serving as a benchmark, we could use `WITH`: 
 
-`OBJECT.NEW({{data.vin, data.vehicle}})`
+`WITH(addcurve, FN(x, x + 4), MAP(addcurve, data.vehicle_ratings))`
 
 This would return:
 
 ```json
-{ "3VWJP7AT9CM624721": { "fuel_efficiency": 95, "breaking_time": 2400 } }
+[96, 88, 75, 84, 100]
 ```
 
-It is also possible to employ the dynamic reference character in using `OBJECT.NEW`. For instance, if we wanted to parse the fleet names into an array of objects, we could do so like this: 
+To abstract it even further, we could add a second variable representing the curve: 
 
-`MAP(OBJECT.NEW({{"fleet_name", _}}), data.fleets)`
+`WITH(curve, 100 - MAX(data.vehicle_ratings), addcurve, FN(x, x + curve), MAP(addcurve, data.vehicle_ratings))` 
 
-This would return: 
+This would also return: 
 
 ```json
-[ 
-  { "fleet_name": "alpha" }, 
-  { "fleet_name": "bravo" },
-  { "fleet_name": "charlie" }
-]
+[96, 88, 75, 84, 100]
 ```
