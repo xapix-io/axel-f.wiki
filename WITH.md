@@ -5,9 +5,9 @@ WITH arguments occur in a closure, and as such can be defined as variables withi
 ## Syntax
 
 `WITH([arg1...], arg2)`
-* `arg1` is variable binding, wherein the first argument is the name and the second argument is the variable binding
+* `arg1` is a variable binding or set of bindings, in the form of tuples, wherein the first argument is the variable name and the second argument is the variable value
 * `WITH` takes an indeterminate number of variable binding arguments 
-* `arg2` is the last expression - all previous argument pairs will constitute variable assignments. The result of this expression will be what is returned by the `WITH` function.  
+* `arg2` is an expression that must always occur as the last argument - all previous argument pairs will constitute variable assignments. The result of this expression will be what is returned by the `WITH` function.  
 
 ## Uses
 
