@@ -7,7 +7,8 @@
 `FN([arg1...], arg2)`
 * `arg1` is the expected argument or set of arguments  
 * `FN` takes an indeterminate number of arguments
-* `arg2` is the body of the function, and must always occur as the last argument. The result of this expression will be what is returned by the `FN` function.
+* `arg1` is not required - a function can be defined that takes no external arguments
+* `arg2` is the body of the function, and must always occur as the last argument. The result of this expression will be what is returned by the `FN` function. `arg2` is required. 
 
 ## Uses
 
@@ -21,7 +22,7 @@ Let's say we're given a response with some vehicle performance information that 
 }
 ```
 
-If we wanted relative vehicle scores, with the highest existing score serving as a benchmark, we could use `FN` by passing it as the function argument to MAP: 
+If we wanted relative vehicle scores, with the highest existing score serving as a benchmark, we could use `FN` = to describe that and apply it passing it as the function argument to MAP: 
 
 `MAP(FN(x, x + 4), data.vehicle_ratings)`
 
