@@ -110,3 +110,11 @@
   * [[OBJECT.MERGE]]
 
 </details>
+
+<details>
+  <summary>Macro</summary>
+
+  * [[FN]]
+  * [[WITH]]
+
+</details>
