@@ -1,5 +1,5 @@
 # The FN Function
-###### Function Group: Macro
+###### Function Group: Special
 `FN` denotes an anonymous function. `FN`, like [`WITH`](./WITH), is a closure, and as such allows variables to be defined within the argument context and subsequently referenced.  
 
 ## Syntax
