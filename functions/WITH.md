@@ -1,5 +1,5 @@
 # The WITH Function
-###### Function Group: Macro
+###### Function Group: Special
 WITH arguments occur in a closure, and as such can be defined as variables within the scope of the function arguments. 
 
 ## Syntax
