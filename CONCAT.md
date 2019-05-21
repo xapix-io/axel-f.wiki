@@ -15,8 +15,8 @@ Let's say we're given a response with some vehicle information that looks like t
 ```json
 {  
    "data":{  
-      "japanese_models":[ "Toyota", "Honda", "Nissan" ],
-      "german_models":[ "Volvo", "BMW", "Mercedes Benz" ]
+      "japanese_brands":[ "Toyota", "Honda", "Nissan" ],
+      "german_brands":[ "Volvo", "BMW", "Mercedes Benz" ]
    }
 }
 ```  
