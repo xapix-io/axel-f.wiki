@@ -1,5 +1,5 @@
 # The MAP Function
-###### Function Group: Filter
+###### Function Group: Collection
 `MAP` applies a function to every element in a collection and returns an array.
 
 ## Syntax

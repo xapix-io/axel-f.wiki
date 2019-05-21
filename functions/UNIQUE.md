@@ -1,5 +1,5 @@
 # The UNIQUE Function
-###### Function Group: Filter
+###### Function Group: Collection
 `UNIQUE` returns an array of unique values taken from the source array.  
 
 ## Syntax

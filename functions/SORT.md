@@ -1,5 +1,5 @@
 # The SORT Function
-###### Function Group: Filter
+###### Function Group: Collection
 `SORT` sorts a collection by the values returned from applying a sorting function to each element in said collection.
 
 ## Syntax

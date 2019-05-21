@@ -1,5 +1,5 @@
 # The FILTER Function
-###### Function Group: Filter
+###### Function Group: Collection
 `FILTER` returns an array of elements that have been filtered based on a condition.
 
 ## Syntax

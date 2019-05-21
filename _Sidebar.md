@@ -8,7 +8,7 @@
 ## Available Functions ##
 
 <details>
-  <summary>Text Group</summary>
+  <summary>Text</summary>
 
   * [[ARABIC]]
   * [[CHAR]]
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-  <summary>Logical Group</summary>
+  <summary>Logical</summary>
 
   * [[AND]]
   * [[IF]]
@@ -52,8 +52,9 @@
 </details>
 
 <details>
-  <summary>Filter Group</summary>
+  <summary>Collection</summary>
 
+  * [[CONCAT]]
   * [[FILTER]]
   * [[SORT]]
   * [[UNIQUE]]
@@ -62,7 +63,7 @@
 </details>
 
 <details>
-  <summary>Statistical Group</summary>
+  <summary>Statistical</summary>
 
   * [[AVERAGE]]
   * [[COUNT]]

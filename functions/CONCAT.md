@@ -1,5 +1,5 @@
 # The CONCAT Function
-###### Function Group: Filter
+###### Function Group: Collection
 `CONCAT` concatenates one or more arrays and returns the result an array.
 
 ## Syntax
@@ -21,7 +21,7 @@ Let's say we're given a response with some vehicle information that looks like t
 }
 ```  
 
-Let's say we want to combine the two brand arrays into one array containing all brand names. We can do it using `CONCAT`: 
+Let's say we want to combine the two brand arrays into one array containing all brand names. We can do it using `CONCAT`:
 
 `CONCAT(data.japanese_brands, data.german_brands)`
 
