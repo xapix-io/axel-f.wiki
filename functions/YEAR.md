@@ -13,4 +13,4 @@ To get the current year, we can call `YEAR` with an argument of a date object.
 
 For instance, if we want to find the current year, we can call `YEAR(TODAY())`, with the [`TODAY`](./TODAY) function being the argument. This returns a four-digit integer representing the current year.
 
-The structure of the date response returned follows the ISO 8601 standard.
+If the current date were April 27th, 2099, `YEAR(TODAY())` would return `2099`. 
