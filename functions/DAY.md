@@ -9,23 +9,8 @@
 
 ## Uses
 
-Let's say we received a response with some insurance claim information:
+To get the current day, we can call `DAY` with an argument of a date object.  
 
-```json
-{  
-   "data":{  
-      "claim": {
-        "issue_number": "2a515",
-        "date": "NOW()"
-      }
-   }
-}
-```
-
-If we wanted to find the day of the month for the `date` field, which is set to the value of [`NOW`](./NOW), we could use `DAY`:
-
-`DAY(data.claim.date)`
-
-Which would return an integer with the day at the time of calling.
+For instance, if we want to find the current day as an integer, we can call `DAY(TODAY())`, with the [`TODAY`](./TODAY) function being the argument. This will return an integer representing the current day.
 
 The structure of the date response returned follows the ISO 8601 standard.
