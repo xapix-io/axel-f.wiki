@@ -9,23 +9,8 @@
 
 ## Uses
 
-Let's say we received a response with some insurance claim information:
+To get the current month, we can call `MONTH` with an argument of a date object.  
 
-```json
-{  
-   "data":{  
-      "claim": {
-        "issue_number": "2a515",
-        "date": "NOW()"
-      }
-   }
-}
-```
-
-If we wanted to find the month of the year for the `date` field, which is set to the value of [`NOW`](./NOW), we could use `MONTH`:
-
-`MONTH(data.claim.date)`
-
-Which would return an integer with the month at the time of calling.
+For instance, if we wanted to find the current month, we could call `MONTH(TODAY())`, with the [`TODAY`](./TODAY) function being the argument. This will return an integer representing the current month.
 
 The structure of the date response returned follows the ISO 8601 standard.
