@@ -63,6 +63,17 @@
 </details>
 
 <details>
+  <summary>Date</summary>
+
+  * [[DATE]]
+  * [[DAY]]
+  * [[MONTH]]
+  * [[TODAY]]
+  * [[YEAR]]
+
+</details>
+
+<details>
   <summary>Statistical</summary>
 
   * [[AVERAGE]]
