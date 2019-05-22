@@ -9,19 +9,12 @@
 
 ## Uses
 
-If we received some incomplete data and wanted to inject a timestamp, we could do so with `NOW`:
-
-```json
-{  
-   "data":{  
-      "VIN": "4T1SV22E3MU392268",
-      "date_requested": null
-   }
-}
-```
-
-We can use `NOW` to set the value of the `date_requested` field. Calling `NOW` would return something like:
+Calling `NOW` will return a datetime object that looks something like this: 
 
 `2019-05-22T09:51:16.597Z`
 
 The structure of the datetime response returned follows the ISO 8601 standard.
+
+## Notes
+
+The `NOW` function is similar to the [`TODAY`](./TODAY) function, with the primary difference being that `NOW` returns a datetime object, whereas `TODAY` returns only a date.
