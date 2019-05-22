@@ -9,23 +9,8 @@
 
 ## Uses
 
-Let's say we received a response with some insurance claim information:
+To get the current year, we can call `YEAR` with an argument of a date object.  
 
-```json
-{  
-   "data":{  
-      "claim": {
-        "issue_number": "2a515",
-        "date": "NOW()"
-      }
-   }
-}
-```
-
-If we wanted to find the year for the value of the `date` field, which is set to the value of [`NOW`](./NOW), we could use `YEAR`:
-
-`YEAR(data.claim.date)`
-
-Which would return an integer with the year at the time of calling.
+For instance, if we wanted to find the current year, we could call `YEAR(TODAY())`, with the[`TODAY`](./TODAY) function being the argument. This would return a four-digit integer representing the current year.
 
 The structure of the date response returned follows the ISO 8601 standard.
