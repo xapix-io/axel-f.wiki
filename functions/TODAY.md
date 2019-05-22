@@ -9,18 +9,7 @@
 
 ## Uses
 
-If we received some incomplete data and wanted to inject a timestamp, we could do so with `TODAY`:
-
-```json
-{  
-   "data":{  
-      "VIN": "4T1SV22E3MU392268",
-      "date_requested": null
-   }
-}
-```
-
-We can use `TODAY` to set the value of the `date_requested` field. Calling `TODAY` would return something like:
+Calling `TODAY` will return a date object that looks something like this: 
 
 `2019-05-22T00:00:00.000Z`
 
