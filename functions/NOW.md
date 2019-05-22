@@ -17,4 +17,4 @@ The structure of the datetime response returned follows the ISO 8601 standard.
 
 ## Notes
 
-The `NOW` function is similar to the [`TODAY`](./TODAY) function, with the primary difference being that `NOW` returns a datetime object, whereas `TODAY` returns only a date.
+The `NOW` function is similar to the [`TODAY`](./TODAY) function, with the primary difference being that `NOW` returns a datetime object, whereas `TODAY` returns only a date object.
