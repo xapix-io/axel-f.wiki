@@ -68,6 +68,7 @@
   * [[DATE]]
   * [[DAY]]
   * [[MONTH]]
+  * [[NOW]]
   * [[TODAY]]
   * [[YEAR]]
 
