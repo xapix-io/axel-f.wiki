@@ -25,6 +25,6 @@ Let's say we want to design a function that joins two strings and then capitaliz
 }
 ```
 
-We could write the function `MAP(composition(UPPER, CONCATENATE), [[user_one.first_name, user_one,last_name], [user_two.first_name, user_two,last_name]]`. 
+We could write the function `MAP(composition(UPPER, CONCATENATE), [[user_one.first_name, user_one,last_name], [user_two.first_name, user_two,last_name]])`. 
 
 This would return: `["ANDREYRUDENKO","KIRILLCHERNYSHOV"]`.
