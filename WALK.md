@@ -15,7 +15,7 @@
 
 ###### Arity: 3
 
-`WALK(arg1, arg2)`
+`WALK(arg1, arg2, arg3)`
 
 -   arg1 is a function to apply to all leaf nodes within arg2
 -   arg2 is an integer representing the level of depth
