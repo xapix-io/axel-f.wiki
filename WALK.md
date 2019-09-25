@@ -6,8 +6,6 @@
 
 ## Syntax
 
-### Arity
-
 ###### Arity: 2
 
 `WALK(arg1, arg2)`
