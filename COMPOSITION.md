@@ -1,8 +1,8 @@
 # The COMPOSITION Function
 ###### Function Group: Special
 
-`COMPOSITION` takes a set of functions as its argument and returns a function that is the product of the sequential application of those functions. Takes an indeterminate number of arguments (the rightmost function will evaluate them) and yields the result to the next function (directly to the left of the function just executed).
-
+`COMPOSITION` takes a set of functions as its arguments and returns a function that is the result of the sequential application of those functions, evaluating the rightmost expression first and yielding the result to the next function (directly to the left of the function just executed).
+ 
 ## Syntax
 
 `COMPOSITION(args...)`
