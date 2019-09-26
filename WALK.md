@@ -30,11 +30,19 @@ Given the following data structure:
   "users": {
     "user_one": {
       "first_name": "Andrey",
-      "last_name": "Rudenko"
+      "last_name": "Rudenko",
+      "meta": {
+        "server": "oceania",
+        "activity": "high"
+      }
     },
     "user_two": {
       "first_name": "Kirill",
-      "last_name": "Chernyshov"
+      "last_name": "Chernyshov",
+      "meta": {
+        "server": "europe",
+        "activity": "low"
+      }
     }
   }
 }
@@ -51,52 +59,68 @@ This would return:
   "users": {
     "user_one": {
       "first_name": "ANDREY",
-      "last_name": "RUDENKO"
+      "last_name": "RUDENKO",
+      "meta": {
+        "server": "oceania",
+        "activity": "high"
+      }
     },
     "user_two": {
       "first_name": "KIRILL",
-      "last_name": "CHERNYSHOV"
-    }
-  }
-}
-```
-
-We can also use `WALK` with three arguments. Given the following data structure:
-
-```json
-{
-  "users": {
-    "alpha": {
-      "user_one": "ANDREYRUDENKO"
-    },
-    "beta": {
-      "active":
-      {
-        "user_one": "KIRILLCHERNYSHOV"
-      },
-      "inactive": {
-        "user_one": "CHRISTOPHERKLAUS"
+      "last_name": "CHERNYSHOV",
+      "meta": {
+        "server": "oceania",
+        "activity": "low"
       }
     }
   }
 }
 ```
 
-We could lowercase all of the names in the above list with `WALK(LOWER, users)`. This would return:
+We can also use `WALK` with two arguments. Given the following data structure:
 
 ```json
 {
   "users": {
-    "alpha": {
-      "user_one": "andreyrudenko"
+    "user_one": {
+      "first_name": "ANDREY",
+      "last_name": "RUDENKO",
+      "meta": {
+        "server": "OCEANIA",
+        "activity": "HIGH"
+      }
     },
-    "beta": {
-      "active":
-      {
-        "user_one": "kirillchernyshov"
-      },
-      "inactive": {
-        "user_one": "christopherklaus"
+    "user_two": {
+      "first_name": "KIRILL",
+      "last_name": "CHERNYSHOV",
+      "meta": {
+        "server": "OCEANIA",
+        "activity": "HIGH"
+      }
+    }
+  }
+}
+```
+
+We could lowercase all user information in the above list with `WALK(LOWER, users)`. This would return:
+
+```json
+{
+  "users": {
+    "user_one": {
+      "first_name": "Andrey",
+      "last_name": "Rudenko",
+      "meta": {
+        "server": "oceania",
+        "activity": "high"
+      }
+    },
+    "user_two": {
+      "first_name": "Kirill",
+      "last_name": "Chernyshov",
+      "meta": {
+        "server": "europe",
+        "activity": "low"
       }
     }
   }
