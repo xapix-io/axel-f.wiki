@@ -6,7 +6,7 @@
 ## Syntax
 
 `COMPOSITION(args...)`
-* args is a set of arguments to be passed to the rightmost function passed to `COMPOSITION`.
+* args is a set of functions
 
 ## Uses
 
