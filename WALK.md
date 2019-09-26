@@ -2,7 +2,7 @@
 
 ###### Function Group: Collection
 
-`WALK` traverses a data structure down to a given level of depth and applies a given function to all leaf nodes. With a depth argument supplied, `WALK` will travel to the level of depth supplied and execute the function argument. Without the depth argument, the function argument will be applied recursively to all leaf nodes.
+`WALK` traverses a data structure down to a given level of depth and applies a given function to all leaf nodes. With a depth argument supplied, `WALK` will travel to the level of depth supplied and execute the function argument. Without the depth argument, the function argument will be applied to all leaf nodes.
 
 ## Syntax
 
