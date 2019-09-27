@@ -45,6 +45,7 @@
   <summary>Logical</summary>
 
   * [[AND]]
+  * [[EXACT]]
   * [[IF]]
   * [[IFS]]
   * [[NOT]]
