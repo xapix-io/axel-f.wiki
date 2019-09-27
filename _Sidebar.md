@@ -12,6 +12,7 @@
 
   * [[ARABIC]]
   * [[CHAR]]
+  * [[CLEAN]]
   * [[CODE]]
   * [[CONCATENATE]]
   * [[DOLLAR]]
