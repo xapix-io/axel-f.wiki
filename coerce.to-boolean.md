@@ -10,5 +10,7 @@
 ## Notes
 
 To coerce data into a string, use [`coerce.to-string`](./coerce.to-string)
+
 To coerce data into a integer, use [`coerce.to-integer`](./coerce.to-integer)
+
 To coerce data into a float, use [`coerce.to-float`](./coerce.to-float)
